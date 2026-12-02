@@ -1,0 +1,9 @@
+{
+  "name": "agent-roles",
+  "version": "1.0.0",
+  "author": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  },
+  "description": "Six Claude Code sub-agent roles: builder (build with a check that can fail), judge (cold verdict), researcher (sourced facts), batch-reader (one batch of a fan-out read), auditor (rewrite AI-sounding prose), and suborchestrator (split a goal into workers)."
+}

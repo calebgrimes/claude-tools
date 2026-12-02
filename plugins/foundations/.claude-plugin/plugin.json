@@ -1,0 +1,7 @@
+{
+  "name": "foundations",
+  "version": "0.1.0",
+  "description": "A self-improving Claude Code setup for beginners: onboarding interview, lean instructions with a capped learned-rules block, a corrections log, a weekly improve review, a self-cleaning sweep, bug tracing to the instruction that caused it, and starter hooks.",
+  "author": { "name": "Caleb Grimes" },
+  "keywords": ["self-improvement", "CLAUDE.md", "hooks", "skills", "cleanup", "onboarding"]
+}

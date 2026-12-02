@@ -1,0 +1,7 @@
+{
+  "name": "business-launch",
+  "version": "0.2.0",
+  "description": "Interview a new business owner in depth, write a launch brief, then walk them through LLC, EIN, bank, domain, email, website, booking and payments, one approved step at a time.",
+  "author": { "name": "Caleb Grimes" },
+  "keywords": ["small business", "LLC", "EIN", "Cloudflare", "domain", "website", "interview", "launch"]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "visual-qa",
+  "version": "1.0.0",
+  "description": "Screenshot a page at desktop and phone width in light and dark, judge each shot against rules, fix the failures, and show a contact sheet and a pass/fail table.",
+  "author": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  }
+}

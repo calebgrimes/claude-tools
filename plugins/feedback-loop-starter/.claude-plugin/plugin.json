@@ -1,0 +1,9 @@
+{
+  "name": "feedback-loop-starter",
+  "version": "1.0.0",
+  "description": "A starter for a Claude feedback loop. The improve skill reads your recent Claude Code sessions, finds repeat mistakes, and drafts rule changes for you to approve.",
+  "author": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "claude-tools",
+  "owner": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  },
+  "metadata": {
+    "description": "Claude Code skills, agents, and plugins behind the projects on calebgrimes.me. MIT license."
+  },
+  "plugins": [
+    {
+      "name": "3d-explainer",
+      "source": "./plugins/3d-explainer",
+      "description": "Build an interactive 3D teaching model of any machine or system as one HTML page: research, scene spec, build with three.js, verify in Chrome, teaching review."
+    },
+    {
+      "name": "agent-roles",
+      "source": "./plugins/agent-roles",
+      "description": "Six Claude Code sub-agent roles: builder (build with a check that can fail), judge (cold verdict), researcher (sourced facts), batch-reader (one batch of a fan-out read), auditor (rewrite AI-sounding prose), and suborchestrator (split a goal into workers)."
+    },
+    {
+      "name": "business-launch",
+      "source": "./plugins/business-launch",
+      "description": "Interview a new business owner in depth, write a launch brief, then walk them through LLC, EIN, bank, domain, email, website, booking and payments, one approved step at a time."
+    },
+    {
+      "name": "dev-tools",
+      "source": "./plugins/dev-tools",
+      "description": "Three Claude Code skills: root-cause (find the cause of a fault before any fix), review-findings (weigh review findings before you act on them), and council (score copy with blind judges and rewrite until the average is 8 or more)."
+    },
+    {
+      "name": "feedback-loop-starter",
+      "source": "./plugins/feedback-loop-starter",
+      "description": "A starter for a Claude feedback loop. The improve skill reads your recent Claude Code sessions, finds repeat mistakes, and drafts rule changes for you to approve."
+    },
+    {
+      "name": "foundations",
+      "source": "./plugins/foundations",
+      "description": "A self-improving Claude Code setup for beginners: onboarding interview, lean instructions with a capped learned-rules block, a corrections log, a weekly improve review, a self-cleaning sweep, bug tracing to the instruction that caused it, and starter hooks."
+    },
+    {
+      "name": "tutor",
+      "source": "./plugins/tutor",
+      "description": "A private tutor skill that pushes back instead of giving answers. Six-step chain (plan, teach, untangle, drill, explain back, test) plus a mastery mode."
+    },
+    {
+      "name": "visual-qa",
+      "source": "./plugins/visual-qa",
+      "description": "Screenshot a page at desktop and phone width in light and dark, judge each shot against rules, fix the failures, and show a contact sheet and a pass/fail table."
+    },
+    {
+      "name": "viz-kit",
+      "source": "./plugins/viz-kit",
+      "description": "Two Claude Code agents for honest charts: viz-storyteller builds static PNG charts with matplotlib, and viz-critic reviews finished charts cold and returns PROUD or FIX."
+    }
+  ]
+}

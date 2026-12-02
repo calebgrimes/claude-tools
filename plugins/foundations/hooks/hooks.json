@@ -1,0 +1,20 @@
+{
+  "description": "Foundations: a short status note at session start, and an optional check before Claude says it is done.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/session_start.py\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/verify_on_stop.py\"", "timeout": 120 }
+        ]
+      }
+    ]
+  }
+}

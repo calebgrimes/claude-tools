@@ -1,0 +1,7 @@
+{
+  "name": "3d-explainer",
+  "version": "0.1.0",
+  "description": "Build an interactive 3D teaching model of any machine or system as one HTML page: research, scene spec, build with three.js, verify in Chrome, teaching review.",
+  "author": { "name": "Caleb Grimes" },
+  "keywords": ["3d", "three.js", "teaching", "explainer", "visualization", "education"]
+}

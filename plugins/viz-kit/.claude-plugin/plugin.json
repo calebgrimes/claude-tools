@@ -1,0 +1,9 @@
+{
+  "name": "viz-kit",
+  "version": "1.0.0",
+  "description": "Two Claude Code agents for honest charts: viz-storyteller builds static PNG charts with matplotlib, and viz-critic reviews finished charts cold and returns PROUD or FIX.",
+  "author": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  }
+}

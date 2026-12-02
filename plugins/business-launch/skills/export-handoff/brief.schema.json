@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "business-launch brief",
+  "description": "Structured launch brief. Never store ID numbers, EINs, account or card numbers, passwords or a home street address in this file.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "owner",
+    "offer",
+    "customer",
+    "brand",
+    "legal",
+    "money",
+    "online",
+    "open_questions",
+    "readiness"
+  ],
+  "properties": {
+    "schema_version": { "const": "0.1" },
+    "updated": { "type": "string", "description": "ISO date" },
+    "owner": {
+      "type": "object",
+      "properties": {
+        "first_name": { "type": "string" },
+        "helper_name": { "type": ["string", "null"] },
+        "one_sentence": { "type": ["string", "null"] }
+      }
+    },
+    "goals": {
+      "type": "object",
+      "properties": {
+        "launched_means": { "type": ["string", "null"] },
+        "target_date": { "type": ["string", "null"] },
+        "hours_per_week": { "type": ["string", "null"] }
+      }
+    },
+    "offer": {
+      "type": "object",
+      "properties": {
+        "what": { "type": ["string", "null"] },
+        "result": { "type": ["string", "null"] },
+        "format": { "type": ["string", "null"] },
+        "price_model": {
+          "type": ["string", "null"],
+          "description": "hourly, project, package, subscription, per item, tiered"
+        },
+        "starting_price": { "type": ["string", "null"] },
+        "launch_offer": { "type": ["string", "null"] },
+        "not_selling_yet": { "type": "array", "items": { "type": "string" } },
+        "capacity": { "type": ["string", "null"] },
+        "first_buyers": { "type": ["string", "null"] }
+      }
+    },
+    "customer": {
+      "type": "object",
+      "properties": {
+        "primary_profile": { "type": ["string", "null"] },
+        "problem": { "type": ["string", "null"] },
+        "trigger": { "type": ["string", "null"] },
+        "decision_maker": { "type": ["string", "null"] },
+        "their_words": { "type": "array", "items": { "type": "string" } },
+        "where_they_are": { "type": "array", "items": { "type": "string" } },
+        "first_channel": { "type": ["string", "null"] },
+        "alternatives": { "type": "array", "items": { "type": "string" } },
+        "not_a_fit": { "type": ["string", "null"] }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "name_chosen": { "type": ["string", "null"] },
+        "name_shortlist": { "type": "array", "items": { "type": "string" } },
+        "legal_vs_trade_name": { "type": ["string", "null"] },
+        "voice_words": { "type": "array", "items": { "type": "string" } },
+        "never_words": { "type": "array", "items": { "type": "string" } },
+        "colors": { "type": ["string", "null"] },
+        "fonts": { "type": ["string", "null"] },
+        "logo_status": {
+          "type": ["string", "null"],
+          "enum": ["none", "idea", "draft", "final", null]
+        },
+        "domain_main": { "type": ["string", "null"] },
+        "domain_backups": { "type": "array", "items": { "type": "string" } },
+        "social_handles": { "type": "array", "items": { "type": "string" } },
+        "keep_off_brand": { "type": ["string", "null"] },
+        "palette": { "type": ["string", "null"], "description": "chosen colors as hex" }
+      }
+    },
+    "legal": {
+      "type": "object",
+      "properties": {
+        "state": { "type": ["string", "null"] },
+        "entity_now": {
+          "type": ["string", "null"],
+          "description": "none, sole proprietor, LLC, corporation"
+        },
+        "owners": { "type": ["string", "null"] },
+        "registered_agent": {
+          "type": ["string", "null"],
+          "description": "self, friend, paid service"
+        },
+        "needs_non_home_address": { "type": ["boolean", "null"] },
+        "address_matches_everywhere": {
+          "type": ["string", "null"],
+          "enum": ["yes", "no", "unsure", null]
+        },
+        "ein_obtained": { "type": ["boolean", "null"] },
+        "trade_name_filing_needed": {
+          "type": ["string", "null"],
+          "enum": ["yes", "no", "unsure", null]
+        },
+        "insurance_needed": { "type": "array", "items": { "type": "string" } },
+        "agreements_needed": { "type": "array", "items": { "type": "string" } },
+        "mailing_address_opt_in": {
+          "type": ["string", "null"],
+          "enum": ["yes", "no", "later", null],
+          "description": "Wants a mailbox-service business address. Never store a home address."
+        },
+        "mailing_address_service": {
+          "type": ["string", "null"],
+          "description": "Service name and status only"
+        }
+      }
+    },
+    "money": {
+      "type": "object",
+      "properties": {
+        "startup_budget": { "type": ["string", "null"] },
+        "monthly_tools_budget": { "type": ["string", "null"] },
+        "monthly_ads_budget": { "type": ["string", "null"] },
+        "runway": { "type": ["string", "null"] },
+        "bank_preference": {
+          "type": ["string", "null"],
+          "description": "Bank name if chosen, or what matters. Never an account number."
+        },
+        "bookkeeping": { "type": ["string", "null"] },
+        "has_cpa": { "type": ["boolean", "null"] }
+      }
+    },
+    "online": {
+      "type": "object",
+      "properties": {
+        "email_type": {
+          "type": ["string", "null"],
+          "enum": ["forward_to_gmail", "full_mailbox", "undecided", null]
+        },
+        "email_addresses": { "type": "array", "items": { "type": "string" } },
+        "site_visitor_actions": { "type": "array", "items": { "type": "string" } },
+        "site_pages": { "type": "array", "items": { "type": "string" } },
+        "assets_on_hand": { "type": "array", "items": { "type": "string" } },
+        "maintainer": { "type": ["string", "null"] },
+        "tech_comfort_1_to_5": { "type": ["integer", "null"], "minimum": 1, "maximum": 5 },
+        "booking": { "type": ["string", "null"] },
+        "payments": { "type": ["string", "null"] },
+        "email_list": { "type": ["string", "null"] },
+        "social": { "type": "array", "items": { "type": "string" } },
+        "launch_style": {
+          "type": ["string", "null"],
+          "enum": ["quiet", "public", "undecided", null]
+        },
+        "launch_date": { "type": ["string", "null"] },
+        "email_list_tool": { "type": ["string", "null"] },
+        "lead_magnet": { "type": ["string", "null"] },
+        "analytics": { "type": ["string", "null"] },
+        "utm_tracking": { "type": ["boolean", "null"] }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": { "type": "string" },
+          "blocks": {
+            "type": ["string", "null"],
+            "description": "which setup step this blocks"
+          },
+          "needs": {
+            "type": ["string", "null"],
+            "description": "owner decision, CPA, attorney, helper"
+          }
+        },
+        "required": ["question"]
+      }
+    },
+    "readiness": {
+      "type": "object",
+      "properties": {
+        "offer_and_buyer": { "enum": ["ready", "partly", "not yet"] },
+        "name": { "enum": ["ready", "partly", "not yet"] },
+        "legal_path": { "enum": ["ready", "partly", "not yet"] },
+        "budget": { "enum": ["ready", "partly", "not yet"] },
+        "online": { "enum": ["ready", "partly", "not yet"] }
+      }
+    },
+    "working_together": {
+      "type": "object",
+      "description": "Owner's consent for how the helper may help. Never store passwords.",
+      "properties": {
+        "helper_may_create_accounts": {
+          "type": ["string", "null"],
+          "enum": ["yes", "yes_ask_each", "no", null]
+        },
+        "accounts_ok": { "type": "array", "items": { "type": "string" } },
+        "code_contact_method": { "type": ["string", "null"] },
+        "screen_share_ok": { "type": ["boolean", "null"] },
+        "banking_entered_by_owner": { "const": true }
+      }
+    }
+  }
+}

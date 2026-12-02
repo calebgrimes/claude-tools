@@ -1,0 +1,9 @@
+{
+  "name": "dev-tools",
+  "version": "1.0.0",
+  "description": "Three Claude Code skills: root-cause (find the cause of a fault before any fix), review-findings (weigh review findings before you act on them), and council (score copy with blind judges and rewrite until the average is 8 or more).",
+  "author": {
+    "name": "Caleb Grimes",
+    "url": "https://calebgrimes.me"
+  }
+}
