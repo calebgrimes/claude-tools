@@ -1,7 +1,7 @@
 {
   "name": "tutor",
-  "version": "1.0.0",
-  "description": "A private tutor skill that pushes back instead of giving answers. Six-step chain (plan, teach, untangle, drill, explain back, test) plus a mastery mode.",
+  "version": "1.1.0",
+  "description": "A private tutor skill that pushes back instead of giving answers. Six-step chain (plan, teach, untangle, drill, explain back, test) plus a mastery mode and a projects mode.",
   "author": {
     "name": "Caleb Grimes",
     "url": "https://calebgrimes.me"

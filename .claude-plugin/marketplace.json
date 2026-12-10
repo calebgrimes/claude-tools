@@ -41,7 +41,7 @@
     {
       "name": "tutor",
       "source": "./plugins/tutor",
-      "description": "A private tutor skill that pushes back instead of giving answers. Six-step chain (plan, teach, untangle, drill, explain back, test) plus a mastery mode."
+      "description": "A private tutor skill that pushes back instead of giving answers. Six-step chain (plan, teach, untangle, drill, explain back, test) plus a mastery mode and a projects mode."
     },
     {
       "name": "visual-qa",
